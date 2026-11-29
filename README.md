@@ -14,11 +14,37 @@
 
 <br/>
 
-[📥 Download Windows](#-download-cfx-fetch) • [📱 Download Android](#-download-cfx-fetch) • [✨ Key Features](#-features) • [📖 Installation](#-installation) • [💬 Community](#-community--support)
+[✨ Features](#-features) • [📥 Downloads](#-download-cfx-fetch) • [📖 Installation](#-installation) • [🛡️ Checksums](#️-package-integrity-sha-256) • [🌐 About & Social Links](#-about--official-social-links)
 
 ---
 
 </div>
+
+## ✨ Features
+
+### 🚀 Core Extraction & Downloading
+- **⚡ Blazing-Fast Turbo Acceleration**  
+  Powered by an optimized `yt-dlp` core paired with `aria2c` multi-socket segmented downloading for maximum throughput on any internet connection.
+- **🎬 4K, 8K Ultra HD & 60FPS Support**  
+  Save media at original bitrates and framerates, preserving VP9/AV1 codecs, HDR color spaces, and ultra-high-definition clarity.
+- **🎵 Studio-Grade Audio Extraction**  
+  Extract pure, lossless audio streams directly to MP3 (up to 320kbps), M4A, FLAC, and OPUS with embedded album art and track metadata.
+- **🌐 1000+ Platforms Supported**  
+  Native extraction for YouTube (Videos, Shorts, Playlists, Streams), Instagram (Reels, Stories, Carousels), TikTok (Watermark-free), Twitter/X, Bilibili, Facebook, Twitch, Reddit, Vimeo, SoundCloud, and more.
+
+### 🧰 Integrated Media Suite & Utilities
+- **🗂️ Batch & Playlist Downloader**  
+  Paste any playlist URL or queue dozens of media links at once with individual pause, resume, and fail-safe recovery.
+- **🔄 Built-In Format Converter**  
+  Transcode media between MP4, MKV, WebM, MOV, and MP3 using FFmpeg hardware-accelerated processing.
+- **🗜️ Smart Video Compressor**  
+  Shrink large video files by up to 80% without noticeable quality degradation for quick messaging and web sharing.
+- **🔄 Zero-Friction GitHub In-App Updates**  
+  Direct GitHub Releases API integration checks for new versions on launch and updates with a single click.
+- **🛡️ 100% Ad-Free & Private**  
+  No tracking, no analytics harvesting, and no ads. All operations remain entirely on your local device.
+
+---
 
 ## 📥 Download CFX FETCH
 
@@ -31,27 +57,6 @@ Download the official latest release directly from GitHub Releases:
 | **📱 Android** | `CFX-FETCH-9.4.0.apk` | **v9.4.0** | [**Download Universal APK**](https://github.com/dilipparvee2603-ui/CFX-FETCH-Release/releases/download/v9.4.0/CFX-FETCH-9.4.0.apk) | Universal (All Devices) |
 
 > 💡 **Notice:** Both the Windows desktop app and Android app include a built-in **Auto-Updater**. Once installed, future updates will be detected and installed seamlessly right inside the app!
-
----
-
-## ✨ Features
-
-- **⚡ Blazing-Fast Multi-Threaded Engine**  
-  Powered by an optimized `yt-dlp` and `aria2c` core with multiple parallel connection threads for maximum download throughput.
-- **🎬 4K, 8K Ultra HD & 60FPS Support**  
-  Download videos at pristine original resolution, preserving HDR color profiles and high-frame-rate 60FPS playback.
-- **🎵 Studio-Grade Audio Extraction**  
-  Extract pure audio streams directly to MP3, M4A, FLAC, and OPUS with embedded thumbnail covers and artist tags.
-- **🌐 1000+ Platforms Supported**  
-  Seamlessly grab content from YouTube, Instagram, TikTok, Twitter/X, Bilibili, Facebook, Vimeo, Reddit, and hundreds more.
-- **🗂️ Playlist & Batch Downloads**  
-  Paste a playlist URL or queue dozens of links simultaneously with pause, resume, and failure auto-retry.
-- **🛠️ Integrated Converter & Compressor**  
-  Built-in FFmpeg hardware-accelerated transcoding tools to resize, compress, and convert media on the fly.
-- **🛡️ 100% Private & Ad-Free**  
-  Local-only processing without analytics tracking, bloatware, or third-party ads.
-- **🔄 Zero-Friction GitHub In-App Updates**  
-  Direct GitHub Releases integration guarantees you always get the latest security and extraction updates automatically.
 
 ---
 
@@ -70,7 +75,7 @@ Download the official latest release directly from GitHub Releases:
 
 ---
 
-## 🛡️ Package Integrity (SHA-256 Checksums)
+## 🛡️ Package Integrity (SHA-256)
 
 Verify your downloaded packages before installation:
 
@@ -99,13 +104,19 @@ SHA-256: 9CB5F380FF1D04825CA52C846E375C4690BA7604E0651EB278208D58DC30C0A5
 
 ---
 
-## 💬 Community & Support
+## 🌐 About & Official Social Links
 
-Join our official communities for help, feature requests, and early announcements:
+Stay connected with the developers, get quick assistance, request new features, and join our creative community:
 
-- 🎮 **Discord Community:** [discord.gg/gXg7QG46ZB](https://discord.gg/gXg7QG46ZB)
-- 📢 **Telegram Channel:** [t.me/cfxstudios](https://t.me/cfxstudios)
-- 🌐 **Official Website:** [cfxstudios.in](https://cfxstudios.in)
+| Channel | Platform | Link |
+| :--- | :--- | :--- |
+| 🌐 **Official Website** | Web Portal | [fetch.cfxstudios.in](https://fetch.cfxstudios.in/) |
+| 💬 **Discord Community** | Community & Chat | [discord.gg/gXg7QG46ZB](https://discord.gg/gXg7QG46ZB) |
+| 📢 **Official Telegram** | Announcements | [t.me/cfxstudios](https://t.me/cfxstudios) |
+| 🆘 **Telegram Help Desk** | 1-on-1 Support | [t.me/cfxhelp1](https://t.me/cfxhelp1) |
+| 🐦 **Twitter / X** | Social Updates | [x.com/CFXSTUDIOSgp](https://x.com/CFXSTUDIOSgp) |
+| 📸 **Instagram** | Behind the Scenes | [instagram.com/thecfxstudios](https://instagram.com/thecfxstudios) |
+| 🎥 **YouTube** | Guides & Showcases | [youtube.com/@cfx_studios](https://youtube.com/@cfx_studios) |
 
 ---
 
