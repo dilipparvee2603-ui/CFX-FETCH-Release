@@ -4,8 +4,9 @@
 
 # CFX FETCH
 
-### Universal High-Speed Video Downloader, Audio Extractor & Media Toolkit
-**Engineered for Windows & Android**
+### 🎬 Up to 8K Ultra HD Video Downloader & Media Toolkit
+**Download Pristine 8K & 4K 60FPS Videos from YouTube, Instagram, Twitter/X, TikTok & 1000+ Platforms**  
+*Engineered for Windows & Android*
 
 [![Release](https://img.shields.io/github/v/release/dilipparvee2603-ui/CFX-FETCH-Release?style=for-the-badge&color=E50914&label=Latest%20Version)](https://github.com/dilipparvee2603-ui/CFX-FETCH-Release/releases/latest)
 [![Platform](https://img.shields.io/badge/Platforms-Windows%20%7C%20Android-informational?style=for-the-badge&color=0A84FF)](https://github.com/dilipparvee2603-ui/CFX-FETCH-Release/releases/latest)
@@ -22,23 +23,28 @@
 
 ## ✨ Features
 
-### 🚀 Core Extraction & Downloading
+### 🎬 Flagship Video & Audio Downloader
+- **🌟 Up to 8K Ultra HD & 60FPS Video Downloading (Main Feature)**  
+  Download videos at jaw-dropping **8K (4320p)**, **4K (2160p)**, and **1080p Full HD** at smooth **60FPS**. Preserves original source bitrates, advanced **VP9 & AV1 codecs**, and rich **HDR color spaces** with zero compression loss.
+- **🌐 1000+ Supported Platforms**  
+  Download high-resolution media natively from all major social networks and video platforms:
+  - 🔴 **YouTube:** Up to 8K/4K Videos, Shorts, Full Playlists, and Live Streams.
+  - 📸 **Instagram:** Full HD Reels, Feed Posts, Stories, and Carousels.
+  - 🐦 **Twitter / X:** Original quality videos and animated GIFs.
+  - 🎵 **TikTok:** Watermark-free videos in original creator quality.
+  - 📺 **Others:** Facebook, Bilibili, Twitch, Reddit, Vimeo, SoundCloud, Pinterest, and 1000+ more!
 - **⚡ Blazing-Fast Turbo Acceleration**  
-  Powered by an optimized `yt-dlp` core paired with `aria2c` multi-socket segmented downloading for maximum throughput on any internet connection.
-- **🎬 4K, 8K Ultra HD & 60FPS Support**  
-  Save media at original bitrates and framerates, preserving VP9/AV1 codecs, HDR color spaces, and ultra-high-definition clarity.
-- **🎵 Studio-Grade Audio Extraction**  
-  Extract pure, lossless audio streams directly to MP3 (up to 320kbps), M4A, FLAC, and OPUS with embedded album art and track metadata.
-- **🌐 1000+ Platforms Supported**  
-  Native extraction for YouTube (Videos, Shorts, Playlists, Streams), Instagram (Reels, Stories, Carousels), TikTok (Watermark-free), Twitter/X, Bilibili, Facebook, Twitch, Reddit, Vimeo, SoundCloud, and more.
+  Engineered with an optimized `yt-dlp` extraction backend and `aria2c` multi-socket segmented downloading to saturate your full internet bandwidth.
+- **🎵 Lossless & High-Bitrate Audio Extractor**  
+  Extract pure, lossless audio streams directly to MP3 (up to 320kbps), M4A, FLAC, and OPUS with automatic metadata, song title, and HD album art tagging.
 
 ### 🧰 Integrated Media Suite & Utilities
 - **🗂️ Batch & Playlist Downloader**  
-  Paste any playlist URL or queue dozens of media links at once with individual pause, resume, and fail-safe recovery.
+  Paste any playlist URL or queue dozens of video links at once with individual pause, resume, and fail-safe recovery.
 - **🔄 Built-In Format Converter**  
   Transcode media between MP4, MKV, WebM, MOV, and MP3 using FFmpeg hardware-accelerated processing.
 - **🗜️ Smart Video Compressor**  
-  Shrink large video files by up to 80% without noticeable quality degradation for quick messaging and web sharing.
+  Shrink large 4K/8K video files by up to 80% without noticeable visual quality loss for easy messaging and web sharing.
 - **🔄 Zero-Friction GitHub In-App Updates**  
   Direct GitHub Releases API integration checks for new versions on launch and updates with a single click.
 - **🛡️ 100% Ad-Free & Private**  
