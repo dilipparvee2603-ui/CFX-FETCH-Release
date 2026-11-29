@@ -58,9 +58,9 @@ Download the official latest release directly from GitHub Releases:
 
 | Platform | Recommended Package | Version | Direct Download Link | Architecture |
 | :--- | :--- | :--- | :--- | :--- |
-| **🪟 Windows** | `CFX.FETCH_9.4.0_x64-setup.exe` | **v9.4.0** | [**Download for Windows (x64)**](https://github.com/dilipparvee2603-ui/CFX-FETCH-Release/releases/download/v9.4.0/CFX.FETCH_9.4.0_x64-setup.exe) | 64-bit (Win 10/11) |
-| **📱 Android** | `CFX-FETCH-9.4.0-arm64-v8a.apk` | **v9.4.0** | [**Download for Android (ARM64)**](https://github.com/dilipparvee2603-ui/CFX-FETCH-Release/releases/download/v9.4.0/CFX-FETCH-9.4.0-arm64-v8a.apk) | ARM64-v8a (Android 8+) |
-| **📱 Android** | `CFX-FETCH-9.4.0.apk` | **v9.4.0** | [**Download Universal APK**](https://github.com/dilipparvee2603-ui/CFX-FETCH-Release/releases/download/v9.4.0/CFX-FETCH-9.4.0.apk) | Universal (All Devices) |
+| **🪟 Windows** | `CFX.FETCH_9.5.0_x64-setup.exe` | **v9.5.0** | [**Download for Windows (x64)**](https://github.com/dilipparvee2603-ui/CFX-FETCH-Release/releases/download/v9.5.0/CFX.FETCH_9.5.0_x64-setup.exe) | 64-bit (Win 10/11) |
+| **📱 Android** | `CFX-FETCH-9.5.0-arm64-v8a.apk` | **v9.5.0** | [**Download for Android (ARM64)**](https://github.com/dilipparvee2603-ui/CFX-FETCH-Release/releases/download/v9.5.0/CFX-FETCH-9.5.0-arm64-v8a.apk) | ARM64-v8a (Android 8+) |
+| **📱 Android** | `CFX-FETCH-9.5.0.apk` | **v9.5.0** | [**Download Universal APK**](https://github.com/dilipparvee2603-ui/CFX-FETCH-Release/releases/download/v9.5.0/CFX-FETCH-9.5.0.apk) | Universal (All Devices) |
 
 > 💡 **Notice:** Both the Windows desktop app and Android app include a built-in **Auto-Updater**. Once installed, future updates will be detected and installed seamlessly right inside the app!
 
@@ -69,12 +69,12 @@ Download the official latest release directly from GitHub Releases:
 ## 📖 Installation
 
 ### 🪟 Windows (10 & 11)
-1. Download **`CFX.FETCH_9.4.0_x64-setup.exe`** from the table above.
+1. Download **`CFX.FETCH_9.5.0_x64-setup.exe`** from the table above.
 2. Run the installer wizard and follow the prompts.
 3. Launch **CFX Fetch** from your Start Menu or Desktop shortcut.
 
 ### 📱 Android (8.0+)
-1. Download **`CFX-FETCH-9.4.0-arm64-v8a.apk`** (or the Universal `.apk`) on your phone.
+1. Download **`CFX-FETCH-9.5.0-arm64-v8a.apk`** (or the Universal `.apk`) on your phone.
 2. Open the downloaded file in your browser or file manager.
 3. If prompted, enable *"Install unknown apps"* for your browser/file manager in Android Settings.
 4. Tap **Install** and open **CFX FETCH**!
@@ -86,13 +86,13 @@ Download the official latest release directly from GitHub Releases:
 Verify your downloaded packages before installation:
 
 ```text
-CFX.FETCH_9.4.0_x64-setup.exe
+CFX.FETCH_9.5.0_x64-setup.exe
 SHA-256: BDB83B2952A27EBE4843BBF7F89678FE3C261703BF5C551776BFA779BF56FAF3
 
-CFX-FETCH-9.4.0-arm64-v8a.apk
+CFX-FETCH-9.5.0-arm64-v8a.apk
 SHA-256: 9CB5F380FF1D04825CA52C846E375C4690BA7604E0651EB278208D58DC30C0A5
 
-CFX-FETCH-9.4.0.apk
+CFX-FETCH-9.5.0.apk
 SHA-256: 9CB5F380FF1D04825CA52C846E375C4690BA7604E0651EB278208D58DC30C0A5
 ```
 
