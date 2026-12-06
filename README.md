@@ -117,7 +117,7 @@ Stay connected with the developers, get quick assistance, request new features, 
 | Channel | Platform | Link |
 | :--- | :--- | :--- |
 | 🌐 **Official Website** | Web Portal | [fetch.cfxstudios.in](https://fetch.cfxstudios.in/) |
-| 💬 **Discord Community** | Community & Chat | [discord.gg/gXg7QG46ZB](https://discord.gg/gXg7QG46ZB) |
+| 💬 **Discord Community** | Community & Chat | [discord.com/invite/gXg7QG46ZB](https://discord.com/invite/gXg7QG46ZB) |
 | 📢 **Official Telegram** | Announcements | [t.me/cfxstudios](https://t.me/cfxstudios) |
 | 🆘 **Telegram Help Desk** | 1-on-1 Support | [t.me/cfxhelp1](https://t.me/cfxhelp1) |
 | 🐦 **Twitter / X** | Social Updates | [x.com/CFXSTUDIOSgp](https://x.com/CFXSTUDIOSgp) |
